@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+Evaluation-3/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+**/.DS_Store
+results/.DS_Store
+
+# Large binary / cache files
+*.npy
+cache/
+*.bin
+*.pt
+*.safetensors
+
+# Hugging Face model cache
+.cache/
+
+# IDE
+.vscode/
+.idea/

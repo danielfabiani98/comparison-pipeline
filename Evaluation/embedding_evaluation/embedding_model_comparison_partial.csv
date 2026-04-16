@@ -1,0 +1,4 @@
+model,triplet_accuracy,mean_sim_gap,retrieval_at_1,MRR,intra_platone,intra_nde,inter_corpus,discrimination_ratio
+mpnet-multilingual,0.826,0.1484,0.261,0.4335,0.4772,0.4946,0.2250,2.1597
+MiniLM-multilingual,0.826,0.1400,0.283,0.4541,0.4874,0.4290,0.1980,2.3136
+LaBSE,0.870,0.0894,0.261,0.4322,0.5206,0.6186,0.4229,1.3470

@@ -1,0 +1,78 @@
+{
+  "Plato (A)": {
+    "0": {
+      "etichetta": "Dinamica del Dialogo e Affermazioni",
+      "descrizione": "Frammenti di interazione socratica incentrati sullo scambio verbale, conferme e transizioni logiche tra gli interlocutori."
+    },
+    "1": {
+      "etichetta": "Trascendenza del Bello e Ordine Divino",
+      "descrizione": "Riflessioni sulla natura metafisica della bellezza, l'ascesa verso l'Idea del Bello e il legame tra l'estetica e la perfezione divina."
+    },
+    "2": {
+      "etichetta": "Luce della Conoscenza e Visione Intellettuale",
+      "descrizione": "Metafore solari e visive riguardanti il passaggio dall'ignoranza (ombre) alla verità (luce), includendo l'ispirazione divina e il volo dell'anima."
+    },
+    "3": {
+      "etichetta": "Cura dell'Anima e Virtù Civica",
+      "descrizione": "Insegnamenti etici focalizzati sul distacco dai beni materiali e sul primato della cura della propria interiorità e del sapere morale."
+    },
+    "4": {
+      "etichetta": "Dualismo e Immortalità dell'Anima",
+      "descrizione": "Argomentazioni sulla distinzione tra la sostanza corporea visibile e quella spirituale invisibile, sottolineando l'immortalità dell'anima."
+    },
+    "5": {
+      "etichetta": "La Pratica della Filosofia e il Morire",
+      "descrizione": "Definizione dell'identità del filosofo come colui che esercita la liberazione dell'anima e si prepara distaccandosi dalle passioni umane."
+    },
+    "6": {
+      "etichetta": "Logica della Contrarietà e Stati d'Animo",
+      "descrizione": "Esame dialettico degli opposti e dei sentimenti contrastanti che emergono durante l'indagine filosofica, tra dubbio e certezza."
+    },
+    "7": {
+      "etichetta": "Riferimenti Narrativi e Metodo Maieutico",
+      "descrizione": "Episodi narrativi specifici tratti dai dialoghi che illustrano la messa in dubbio delle opinioni comuni e l'attivazione della ricerca interiore."
+    },
+    "8": {
+      "etichetta": "Escatologia e Giudizio Post-Morte",
+      "descrizione": "Visione metafisica del destino finale dell'anima, la sua trasmigrazione e la valutazione morale del trascorso terreno."
+    }
+  },
+  "Report-Feno (B)": {
+    "0": {
+      "etichetta": "Pace e Benessere nell'Oltre",
+      "descrizione": "Descrizioni della sensazione di calma assoluta, gioia e amore universale provate durante il distacco dal corpo."
+    },
+    "1": {
+      "etichetta": "Sensazioni Fisiche e Distacco",
+      "descrizione": "Resoconti focalizzati sul corpo fisico, rumori uditivi improvvisi e sensazioni tattili (freddo, calore) durante l'inizio dell'evento."
+    },
+    "2": {
+      "etichetta": "Transizione Luminosa e Tunnel",
+      "descrizione": "Il passaggio attraverso uno spazio oscuro (tunnel o buio) verso una sorgente di luce bianca o colorata di grande intensità."
+    },
+    "3": {
+      "etichetta": "Comunicazioni e Messaggi Ricevuti",
+      "descrizione": "Incontri con entità o guide che trasmettono istruzioni riguardo al ritorno o alla missione da compiere."
+    },
+    "4": {
+      "etichetta": "Contesto Clinico e Rianimazione",
+      "descrizione": "Riferimenti diretti all'ambiente ospedaliero, ai tentativi dei medici di rianimazione e improvviso risveglio nel corpo."
+    },
+    "5": {
+      "etichetta": "Confini e Decisioni di Ritorno",
+      "descrizione": "Momenti critici in cui viene presa la decisione di tornare, spesso legata a una sensazione di pericolo o a un limite non superabile."
+    },
+    "6": {
+      "etichetta": "Revisione della Vita e Ricordi",
+      "descrizione": "Visione di immagini o scene del proprio passato, spesso interpretate come un bilancio della propria esistenza."
+    },
+    "7": {
+      "etichetta": "Percezione Alterata del Tempo",
+      "descrizione": "Descrizioni della natura non lineare del tempo nell'esperienza extra-corporea, dove passato e presente sembrano sovrapporsi."
+    },
+    "8": {
+      "etichetta": "Dimensione Spirituale e Senso del Divino",
+      "descrizione": "Esperienze di unione mistica con una coscienza superiore, Dio o l'assoluto onnipotente."
+    }
+  }
+}
